@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f6f4fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #5b3fa3;
+    color: white;
+    padding: 1.2rem;
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+}
+
+.site-header {
+    background-color: #5b3fa3;
+    color: white;
+    padding: 1.2rem;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN */
+main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* BUTTON */
+.button {
+    display: inline-block;
+    margin-top: 1rem;
+    margin-right: 0.5rem;
+    padding: 0.6rem 1.2rem;
+    background-color: #7b5fc6;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.button:hover {
+    background-color: #684ab0;
+}
+
+/* HERO IMAGE */
+.hero-image {
+    margin-top: 2rem;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* PRODUCT */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.product-card {
+    background: white;
+    padding: 1.2rem;
+    border-radius: 10px;
+    border-top: 6px solid #7b5fc6;
+}
+
+/* PRICING */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.pricing-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 2px solid #7b5fc6;
+    text-align: center;
+}
+
+.price {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #5b3fa3;
+}
+
+/* TEAM */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.team-card {
+    background: white;
+    padding: 1rem;
+    border-radius: 10px;
+    border-left: 6px solid #7b5fc6;
+    text-align: center;
+}
+
+.team-card img {
+    width: 100%;
+    max-width: 140px;
+    border-radius: 8px;
+    margin-top: 0.5rem;
+}
+
+/* FOOTER */
+footer {
+    background-color: #5b3fa3;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 3rem;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+}
